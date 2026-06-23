@@ -267,3 +267,8 @@ object-fit:cover;
 border-radius:50%;
 margin-bottom:15px;
 }
+nav a,
+nav a:visited{
+color:white !important;
+text-decoration:none;
+}
