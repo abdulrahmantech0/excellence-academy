@@ -1,0 +1,387 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Excellence Academy Prayagraj</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <nav>
+        <h2>Excellence Academy</h2>
+
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#courses">Courses</a></li>
+            <li><a href="#results">Results</a></li>
+            <li><a href="#faculty">Faculty</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section id="home" class="hero">
+
+    <h1>Best Coaching Institute in Prayagraj</h1>
+
+    <p>
+        Prepare for SSC, Banking, Railway, CDS, NDA and Defence Exams
+    </p>
+
+    <a href="#contact" class="btn">
+        Apply Now
+    </a>
+
+</section>
+
+<a href="#courses" class="btn">
+View Courses
+</a>
+
+```html
+<section id="admission">
+
+<h2>Admission Enquiry</h2>
+
+<form class="admission-form" onsubmit="sendToWhatsApp(event)">
+
+<input type="text" id="name" placeholder="Your Name" required>
+
+<input type="email" id="email" placeholder="Email Address" required>
+
+<input type="tel" id="mobile" placeholder="Mobile Number" required>
+
+<button type="submit">
+Submit
+</button>
+
+</form>
+
+</section>
+
+<script>
+function sendToWhatsApp(event){
+
+event.preventDefault();
+
+let name = document.getElementById("name").value;
+let email = document.getElementById("email").value;
+let mobile = document.getElementById("mobile").value;
+
+let message =
+"New Admission Enquiry%0A%0A" +
+"Name: " + name + "%0A" +
+"Email: " + email + "%0A" +
+"Mobile: " + mobile;
+
+let phone = "919026131350";
+
+window.open(
+"https://wa.me/" + phone + "?text=" + message,
+"_blank"
+);
+
+}
+</script>
+```
+
+
+<section id="about">
+
+<h2>About Excellence Academy</h2>
+
+<p>
+Excellence Academy is one of the leading coaching institutes in Prayagraj
+providing quality education for SSC, Banking, Railway, CDS, NDA and Defence examinations.
+Our mission is to guide students towards success through expert faculty,
+modern teaching methods and regular mock tests.
+</p>
+
+</section>
+
+<section id="courses">
+
+    <h2>Our Courses</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>SSC CGL</h3>
+            <p>Complete preparation with mock tests.</p>
+        </div>
+
+        <div class="card">
+            <h3>Banking</h3>
+            <p>IBPS, SBI PO and Clerk preparation.</p>
+        </div>
+
+        <div class="card">
+            <h3>Railway</h3>
+            <p>RRB NTPC, Group D and Technician.</p>
+        </div>
+
+        <div class="card">
+            <h3>CDS & Defence</h3>
+            <p>CDS, NDA, AFCAT and SSB Guidance.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section id="results">
+
+    <h2>Our Results</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>SSC CGL</h3>
+            <p>150+ Selections</p>
+        </div>
+
+        <div class="card">
+            <h3>Banking</h3>
+            <p>100+ Selections</p>
+        </div>
+
+        <div class="card">
+            <h3>Railway</h3>
+            <p>200+ Selections</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section id="stats">
+
+    <h2>Our Achievements</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h1>5000+</h1>
+            <p>Students Trained</p>
+        </div>
+
+        <div class="card">
+            <h1>450+</h1>
+            <p>Government Selections</p>
+        </div>
+
+        <div class="card">
+            <h1>95%</h1>
+            <p>Success Rate</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section id="testimonials">
+
+    <h2>What Our Students Say</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            ⭐⭐⭐⭐⭐
+            <p>Excellent faculty and study material.</p>
+            <h4>- Rahul Kumar</h4>
+        </div>
+
+        <div class="card">
+            ⭐⭐⭐⭐⭐
+            <p>Best coaching institute in Prayagraj.</p>
+            <h4>- Ayesha Khan</h4>
+        </div>
+
+        <div class="card">
+            ⭐⭐⭐⭐⭐
+            <p>Helped me clear SSC exam.</p>
+            <h4>- Aman Singh</h4>
+        </div>
+
+    </div>
+
+</section>
+
+<section>
+
+<h2>Recent Selections</h2>
+
+<div class="cards">
+
+<div class="card">
+🏆 SSC CGL 2025
+<h3>Rahul Kumar</h3>
+</div>
+
+<div class="card">
+🏆 IBPS PO
+<h3>Ayesha Khan</h3>
+</div>
+
+<div class="card">
+🏆 Railway NTPC
+<h3>Aman Singh</h3>
+</div>
+
+</div>
+
+</section>
+
+<section id="gallery">
+
+<h2>Our Gallery</h2>
+
+<div class="gallery">
+
+<img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?w=600" alt="Classroom">
+
+<img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=600" alt="Students">
+
+<img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=600" alt="Training">
+
+<img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?w=600" alt="Study">
+
+</div>
+
+</section>
+
+<section id="selections">
+
+<h2>Latest Selections</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Rahul Kumar</h3>
+<p>SSC CGL 2025</p>
+</div>
+
+<div class="card">
+<h3>Ayesha Khan</h3>
+<p>IBPS PO</p>
+</div>
+
+<div class="card">
+<h3>Aman Singh</h3>
+<p>Railway NTPC</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="faculty">
+
+<h2>Our Expert Faculty</h2>
+
+<div class="cards">
+
+<div class="card">
+<img src="https://randomuser.me/api/portraits/men/32.jpg" width="120">
+<h3>Rajesh Sir</h3>
+<p>Quantitative Aptitude</p>
+</div>
+
+<div class="card">
+<img src="https://randomuser.me/api/portraits/women/44.jpg" width="120">
+<h3>Shivani Ma'am</h3>
+<p>Reasoning Expert</p>
+</div>
+
+<div class="card">
+<img src="https://randomuser.me/api/portraits/men/55.jpg" width="120">
+<h3>Aman Sir</h3>
+<p>General Studies</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="faq">
+
+<h2>Frequently Asked Questions</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>What courses do you offer?</h3>
+<p>SSC, Banking, Railway, CDS, NDA and Defence Exams.</p>
+</div>
+
+<div class="card">
+<h3>Do you provide online classes?</h3>
+<p>Yes, online and offline both modes are available.</p>
+</div>
+
+<div class="card">
+<h3>How can I take admission?</h3>
+<p>Fill the admission enquiry form or contact us directly.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="contact">
+
+<h2>Contact Us</h2>
+<iframe
+src="https://www.google.com/maps?q=Prayagraj&output=embed"
+width="100%"
+height="350"
+style="border:0; border-radius:15px;"
+allowfullscreen=""
+loading="lazy">
+</iframe>
+
+    <p>📍 Prayagraj, Uttar Pradesh</p>
+
+    <p>📞 +91 9026131350</p>
+
+    <p>✉️ info@excellenceacademy.com</p>
+
+</section>
+
+<footer>
+
+<h2>Excellence Academy</h2>
+
+<p>
+Building Future Government Officers Since 2015
+</p>
+
+<p>
+📍 Prayagraj, Uttar Pradesh
+</p>
+
+<p>
+📞 +91 9026131350
+</p>
+
+<p>
+✉ info@excellenceacademy.com
+</p>
+
+<p>
+© 2026 Excellence Academy
+</p>
+
+</footer>
+
+<a href="https://wa.me/919026131350" class="whatsapp">
+    💬
+</a>
+
+</body>
+</html>
+```

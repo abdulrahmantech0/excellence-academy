@@ -1,0 +1,269 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+line-height:1.6;
+background:#f5f7fa;
+}
+
+header{
+background:#08152f;
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+nav{
+max-width:1200px;
+margin:auto;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:18px;
+}
+
+nav h2{
+color:white;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:25px;
+}
+
+nav a{
+transition:0.3s;
+}
+
+nav a:hover{
+color:#38bdf8;
+}
+
+nav a:hover{
+color:#38bdf8;
+}
+
+.hero{
+height: 75vh;
+
+background:
+linear-gradient(
+rgba(0,0,0,0.60),
+rgba(0,0,0,0.60)
+),
+url("https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1400&q=80");
+
+background-size:cover;
+background-position:center;
+
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+
+text-align:center;
+color:white;
+padding:20px;
+}
+
+.hero h1{
+font-size:4rem;
+margin-bottom:20px;
+}
+
+.hero p{
+font-size:1.3rem;
+margin-bottom:25px;
+}
+
+.btn{
+background:white;
+color:#2563eb;
+padding:14px 30px;
+border-radius:8px;
+text-decoration:none;
+font-weight:bold;
+}
+
+.btn:hover{
+transform:scale(1.05);
+transition:0.3s;
+}
+
+section{
+padding:70px 20px;
+text-align:center;
+}
+
+section h2{
+margin-bottom:25px;
+font-size:2.3rem;
+}
+
+.cards{
+display:flex;
+justify-content:center;
+gap:25px;
+flex-wrap:wrap;
+margin-top:25px;
+}
+
+.card{
+background:white;
+padding:25px;
+width:260px;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-12px) scale(1.03);
+box-shadow:0 15px 30px rgba(0,0,0,0.15);
+}
+
+footer{
+background:#08152f;
+color:white;
+text-align:center;
+padding:25px;
+}
+
+.whatsapp{
+position:fixed;
+right:20px;
+bottom:20px;
+
+width:65px;
+height:65px;
+
+background:#25D366;
+
+border-radius:50%;
+
+display:flex;
+justify-content:center;
+align-items:center;
+
+font-size:30px;
+text-decoration:none;
+
+box-shadow:0 5px 15px rgba(0,0,0,0.3);
+}
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:2.2rem;
+}
+
+.hero p{
+font-size:1rem;
+}
+
+nav{
+flex-direction:column;
+gap:15px;
+}
+
+nav ul{
+flex-wrap:wrap;
+justify-content:center;
+}
+}
+#admission{
+padding:70px 20px;
+background:white;
+text-align:center;
+}
+
+.admission-form{
+max-width:500px;
+margin:auto;
+display:flex;
+flex-direction:column;
+gap:15px;
+}
+
+.admission-form input{
+padding:15px;
+border:1px solid #ccc;
+border-radius:8px;
+}
+
+.admission-form button{
+padding:15px;
+background:#2563eb;
+color:white;
+border:none;
+border-radius:8px;
+cursor:pointer;
+font-size:16px;
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+max-width:1200px;
+margin:auto;
+}
+
+.gallery img{
+width:100%;
+height:250px;
+object-fit:cover;
+border-radius:15px;
+transition:0.4s;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.gallery img:hover{
+transform:scale(1.05);
+}
+
+#about p{
+max-width:900px;
+margin:auto;
+font-size:18px;
+line-height:1.8;
+}
+
+#faq{
+max-width:1000px;
+margin:auto;
+}
+
+iframe{
+margin-top:30px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+#faq .cards{
+display:flex;
+justify-content:center;
+gap:25px;
+flex-wrap:wrap;
+margin-top:30px;
+}
+
+#faq .card{
+width:300px;
+min-height:220px;
+display:flex;
+flex-direction:column;
+justify-content:center;
+}
+
+#faculty img{
+width:120px;
+height:120px;
+object-fit:cover;
+border-radius:50%;
+margin-bottom:15px;
+}
